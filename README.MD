@@ -111,13 +111,3 @@ DeepSeek 这边，V4-Flash 输入只要 1 元、输出 4 元，缓存读取 0.02
 模型可以换，接口不用换。花多少，日志里写着；省多少，折扣标签上明明白白。
 
 **官方价格5折、可开增值税发票、国模全系列一站接入**，如果你正在找一个靠谱的国产大模型聚合平台，**[现在就注册一把密钥](https://www.snowballapi.com/register?aff=i9xN)**，先发一句"你好"试试。
-
----
-
-### 快速信息
-
-- **平台名称**：雪球AI / Snowballapi
-- **运营主体**：石家庄滚雪球科技有限公司（冀ICP备2026019522号-1）
-- **免费注册**：[立即注册，官方价格5折起](https://www.snowballapi.com/register?aff=i9xN)
-- **在架模型**：29 个（DeepSeek、智谱 GLM、通义千问、Kimi、MiniMax、Seedance、MiMo 等）
-- **服务电话**：15200031287，**客服邮箱**：token@snowballapi.cn
