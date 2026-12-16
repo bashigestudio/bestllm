@@ -2,9 +2,7 @@
 
 ![国产大模型聚合平台首页，一个API调用多个国产大模型，兼容OpenAI和Claude协议](xueqiu.jpg)
 
-> 一个API，调用多个国产大模型。兼容OpenAI和Claude协议。
->
-> **[免费注册，官方价格5折起](https://www.snowballapi.com/register?aff=i9xN)**
+一个API，调用多个国产大模型。兼容OpenAI和Claude协议。**[免费注册，官方价格5折起](https://www.snowballapi.com/register?aff=i9xN)**
 
 ## 写在前面：你是不是也有过这种烦恼
 
